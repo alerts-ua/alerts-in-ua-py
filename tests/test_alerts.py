@@ -45,6 +45,12 @@ class AlertsTestCase(unittest.TestCase):
         self.assertEqual(alerts.get_red_alerts(), [])
         self.assertEqual(alerts.get_alerts_with_threat_type("drones"), [])
 
+    def test_location_type_helpers(self):
+        self.assertEqual(ids(self.alerts.get_oblast_alerts()), [8757])
+        self.assertEqual(ids(self.alerts.get_raion_alerts()), [285526, 285567])
+        self.assertEqual(ids(self.alerts.get_hromada_alerts()), [76016, 257385, 262473])
+        self.assertEqual(ids(self.alerts.get_city_alerts()), [285589])
+
 
 if __name__ == "__main__":
     unittest.main()
