@@ -18,16 +18,16 @@ class Alerts:
         return filtered_alerts
 
     def get_oblast_alerts(self) -> List[Alert]:
-        return self.get_alerts_by_alert_type('oblast')
+        return self.get_alerts_by_location_type('oblast')
 
     def get_raion_alerts(self) -> List[Alert]:
-        return self.get_alerts_by_alert_type('raion')
+        return self.get_alerts_by_location_type('raion')
 
     def get_hromada_alerts(self) -> List[Alert]:
-        return self.get_alerts_by_alert_type('hromada')
+        return self.get_alerts_by_location_type('hromada')
 
     def get_city_alerts(self) -> List[Alert]:
-        return self.get_alerts_by_alert_type('city')
+        return self.get_alerts_by_location_type('city')
 
     def get_alerts_by_alert_type(self, alert_type: str) -> List[Alert]:
         return self.filter('alert_type',alert_type)
